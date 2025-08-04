@@ -106,11 +106,6 @@ This project is licensed under the Apache License 2.0. See [LICENSE](LICENSE) fo
 
 ## 👤 Authors
 
-- Your Name
-- Contributors
-
+- Ritesh Sharma
 ---
 
-## 📬 Contact
-
-For questions or support, open an issue or email [your-email@example.com](mailto:your-email@example.com).
